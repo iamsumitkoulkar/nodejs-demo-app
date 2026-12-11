@@ -47,7 +47,12 @@ Set up a Jenkins pipeline that checks out code from GitHub, installs dependencie
 - **Missing `libatomic.so.1` shared library:** Installed `libatomic1` inside the Jenkins container so Node.js binaries execute cleanly[span_35](start_span)[span_35](end_span)[span_36](start_span)[span_36](end_span).
 - **Git push non-fast-forward:** Ran `git pull --rebase origin main` before `git push origin main` to sync remote changes[span_37](start_span)[span_37](end_span)[span_38](start_span)[span_38](end_span).
 
-## Verification
-- Jenkins pipeline completed with `Finished: SUCCESS`[span_39](start_span)[span_39](end_span).
-- Health endpoint `http://localhost:3000/health` returns `{"status":"OK","message":"Application is healthy"}`[span_40](start_span)[span_40](end_span).
-- Screenshots are stored in the `screenshots/` directory[span_41](start_span)[span_41](end_span)[span_42](start_span)[span_42](end_span).
+## Verification & Screenshots
+- Jenkins pipeline completed with `Finished: SUCCESS`.
+- Health endpoint `http://localhost:3000/health` returns `{"status":"OK","message":"Application is healthy"}`.
+
+### Jenkins CI/CD Pipeline Execution
+![Jenkins CI/CD Deploy](screenshots/jenkins-deploy.png)
+
+### Application Deployment & Health Verification
+![Deploy Success](screenshots/deploy-success.png)
